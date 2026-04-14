@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Pilot IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Decision Pilot IA</h1>
+        <p>Aplicación para estructurar decisiones complejas y generar prompts razonados.</p>
+
+        <label for="caso-select">Selecciona un caso:</label>
+        <select id="caso-select">
+            <option value="">-- Elige un caso --</option>
+            <option value="caso1">Admisión y becas universitarias</option>
+            <option value="caso2">Tickets internos de soporte TI</option>
+            <option value="caso3">Devoluciones y fraude en e-commerce</option>
+            <option value="caso4">Asistente de documentación corporativa</option>
+        </select>
+
+        <div class="form-group">
+            <label>Contexto:</label>
+            <textarea id="contexto" rows="2"></textarea>
+
+            <label>Decisión a tomar:</label>
+            <textarea id="decision" rows="2"></textarea>
+
+            <label>Datos disponibles / Métricas:</label>
+            <textarea id="datos" rows="2"></textarea>
+
+            <label>Restricciones / Riesgos:</label>
+            <textarea id="restricciones" rows="2"></textarea>
+        </div>
+
+        <div class="actions">
+            <button id="btn-generar">Generar Prompt</button>
+            <button id="btn-copiar" disabled>Copiar al portapapeles</button>
+        </div>
+
+        <div class="output">
+            <h2>Prompt Generado:</h2>
+            <pre id="prompt-salida">Selecciona un caso y genera el prompt...</pre>
+        </div>
+
+        <footer>
+            <p>Proyecto para Laboratorio IA | <a href="#" target="_blank">Enlace al Repositorio</a></p>
+        </footer>
+    </div>
+    <script src="prompts.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+{
+    "caso1": {
+        "nombre": "Admisión y becas",
+        "contexto": "Universidad con alto volumen de solicitudes anuales.",
+        "decision": "¿Desplegar un asistente con IA para prevalidar solicitudes sin perder equidad?",
+        "datos": "10,000 solicitudes/mes, 15% expedientes incompletos, resolución en 30 días.",
+        "restricciones": "Alta sensibilidad de datos, riesgo de sesgo en decisiones, exigencia de revisión humana."
+    },
+    "caso2": {
+        "nombre": "Tickets soporte TI",
+        "contexto": "Mesa de ayuda corporativa saturada por consultas repetitivas.",
+        "decision": "¿Automatizar la clasificación y el escalado inicial de tickets?",
+        "datos": "5,000 tickets/mes, 40% repetidos, SLA objetivo 4 horas.",
+        "restricciones": "Incidentes críticos (caída de servidores) no pueden retrasarse. Riesgo de falsos positivos."
+    },
+    "caso3": {
+        "nombre": "Devoluciones e-commerce",
+        "contexto": "Tienda online perdiendo margen por costes de logística y fraude.",
+        "decision": "¿Automatizar devoluciones estándar y reservar humanos para fraude?",
+        "datos": "2,000 devoluciones/mes, 5% fraude estimado, valor medio pedido 120€.",
+        "restricciones": "Proteger la experiencia del cliente VIP, reglas claras para excepciones."
+    },
+    "caso4": {
+        "nombre": "Documentación corporativa",
+        "contexto": "Empleados pierden tiempo buscando manuales internos.",
+        "decision": "¿Qué arquitectura (SaaS vs Local) usar para un asistente documental?",
+        "datos": "500 usuarios, 5 consultas/usuario/día, presupuesto mensual 1000€.",
+        "restricciones": "Privacidad de datos estratégicos, latencia máxima de 3 segundos."
+    }
+}
